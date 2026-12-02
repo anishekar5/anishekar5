@@ -42,10 +42,10 @@ I enjoy learning through hands-on labs, investigating security events and explor
 
 ## 🎓 Certifications
 
-- Cyber Security Professional – NASSCOM
-- Cyber Security Professional – IIFIS
-- Cyber Security Certification Training – Skillogic
-- Cybersecurity Internship Certificate – Skillogic
+- [Cyber Security Professional – NASSCOM](https://github.com/anishekar5/Cybersecurity-Portfolio/blob/main/Certifications/NASSCOM%20CyberSecurity%20Professional%20certificate.pdf)
+- [Cyber Security Professional – IIFIS](https://github.com/anishekar5/Cybersecurity-Portfolio/blob/main/Certifications/IIFIS%20Cyber%20Security%20Professional%20certificate.pdf)
+- [Cyber Security Certification Training – Skillogic](https://github.com/anishekar5/Cybersecurity-Portfolio/blob/main/Certifications/Skillogic%20Cyber%20Security%20Certification%20Training%20certificate.pdf)
+- [Cybersecurity Internship Certificate – Skillogic](https://github.com/anishekar5/Cybersecurity-Portfolio/blob/main/Certifications/Skillogic%20Internship%20Certificate.pdf)
 
 ## 📫 Connect With Me
 
